@@ -4,8 +4,6 @@ description: Thumbnail image accompanying student project from 2008.
 file: /courses/2-00b-toy-product-design-spring-2008/1f7c8e53ffd077bdecc3737b098a5bbe_banner.jpg
 file_size: 9219
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

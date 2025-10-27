@@ -7,8 +7,6 @@ description: 'Image accompanying student project: Holy rare earth magnets, Batma
 file: /courses/2-00b-toy-product-design-spring-2008/f2a18c896f4f6301b1f63f9d4e95192e_batcave.jpg
 file_size: 69289
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

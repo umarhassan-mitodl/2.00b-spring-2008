@@ -11,8 +11,6 @@ description: 'Image accompanying student project: Eggman and Friends. Eggman and
 file: /courses/2-00b-toy-product-design-spring-2008/19bafc3d710d97b05a460bbc584ac6e6_eggman.jpg
 file_size: 98044
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

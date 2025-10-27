@@ -4,8 +4,6 @@ description: Thumbnail image accompanying student project from 2006.
 file: /courses/2-00b-toy-product-design-spring-2008/a93ac681f85facf605f620df9a6747df_batcave_icon2.jpg
 file_size: 29644
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

@@ -8,8 +8,6 @@ description: 'Image accompanying student project: FlossZilla. A multi-purpose di
 file: /courses/2-00b-toy-product-design-spring-2008/88f349f48d7829fb5e3ad089461b06db_flosszilla.jpg
 file_size: 51969
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

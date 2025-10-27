@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-00b-toy-product-design-spring-2008/d9f039545ab1ab092bfcc0150af56aba_green_flow.jpg
 file_size: 88933
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

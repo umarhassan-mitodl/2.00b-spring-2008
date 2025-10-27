@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-00b-toy-product-design-spring-2008/173bf32b9a5a91577befe44420a7d4d4_press.jpg
 file_size: 27759
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

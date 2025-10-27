@@ -9,8 +9,6 @@ description: 'Image accompanying student project: Magnimals. Magnimals are a set
 file: /courses/2-00b-toy-product-design-spring-2008/a85a873e017f2e6e38687ca5ea2162e8_magnimals.jpg
 file_size: 98777
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

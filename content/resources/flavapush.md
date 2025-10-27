@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-00b-toy-product-design-spring-2008/9fe75b99ec447c442826f8f1e3cf339e_flavapush.jpg
 file_size: 39618
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

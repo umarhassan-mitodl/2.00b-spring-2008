@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-00b-toy-product-design-spring-2008/31a890421fd0cd85e96d4da9b95f092d_glow.jpg
 file_size: 43867
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

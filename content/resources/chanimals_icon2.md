@@ -4,8 +4,6 @@ description: Thumbnail image accompanying student project from 2007.
 file: /courses/2-00b-toy-product-design-spring-2008/b9b45e77c56a5e340855d7e5069dc2fd_chanimals_icon2.jpg
 file_size: 1722
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''
